@@ -20,4 +20,4 @@
 
 ---
 
-🌼 *Always learning, always smiling — that’s the plan!*  
+🌼 *Always learning, always smiling, that’s the plan!*  
